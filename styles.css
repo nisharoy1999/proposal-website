@@ -1,0 +1,61 @@
+body {
+    background-color: #f9f9f9;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff6f61;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+.proposal-message {
+    font-size: 1.5em;
+    margin: 20px 0;
+}
+
+.proposal-button {
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.proposal-button:hover {
+    background-color: #e65c50;
+}
+
+/* utility */
+.hidden {
+    display: none !important;
+}
+
+/* response buttons share .proposal-button styles but can be slightly smaller */
+#response-options .proposal-button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-size: 1em;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 0.9em;
+}
